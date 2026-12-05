@@ -1,4 +1,4 @@
-### I build three companies
+### What I build
 
 **[Teurons](https://github.com/teurons)**: a small, AI-native software company, built by one developer and AI. My open source and independent work lives here.
 - [Lumio](https://teurons.com/lumio): your Notion updates, inside your app.
