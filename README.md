@@ -8,6 +8,6 @@
 
 **[MFStack](https://mfstack.com)**: mutual fund infrastructure for distributors, fintechs and wealth firms in India. Active and growing.
 
-**[Betalectic](https://betalectic.com)**: taking founders' ideas from 0 to 1, with offices in Hyderabad and California.
+**[Betalectic](https://betalectic.com)**: since 2016, taking founders' ideas from 0 to 1, with offices in Hyderabad and California.
 
 Writing at [rjv.im](https://rjv.im) · [@rjv_im](https://x.com/rjv_im)
